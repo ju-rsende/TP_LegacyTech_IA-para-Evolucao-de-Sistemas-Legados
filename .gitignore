@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+staleguard-report/
+examples/siga-loja/
+.staleguard_cache.json

@@ -1,0 +1,68 @@
+{
+ "config/settings.yml:2": {
+  "is_temporary": true,
+  "condition": "DATE"
+ },
+ "frontend/cart.js:2": {
+  "is_temporary": true,
+  "condition": "DEPENDENCY_VERSION"
+ },
+ "frontend/cart.js:7": {
+  "is_temporary": true,
+  "condition": "NONE"
+ },
+ "backend/checkout.py:5": {
+  "is_temporary": true,
+  "condition": "PROJECT_VERSION"
+ },
+ "backend/checkout.py:8": {
+  "is_temporary": true,
+  "condition": "PROJECT_VERSION"
+ },
+ "backend/checkout.py:10": {
+  "is_temporary": true,
+  "condition": "DATE"
+ },
+ "backend/checkout.py:17": {
+  "is_temporary": false
+ },
+ "backend/reports.py:2": {
+  "is_temporary": true,
+  "condition": "DATE"
+ },
+ "backend/reports.py:4": {
+  "is_temporary": true,
+  "condition": "NONE"
+ },
+ "backend/compat.py:3": {
+  "is_temporary": true,
+  "condition": "DEPENDENCY_VERSION"
+ },
+ "backend/http_client.py:3": {
+  "is_temporary": true,
+  "condition": "DEPENDENCY_VERSION"
+ },
+ "backend/orders_api.py:6": {
+  "is_temporary": true,
+  "condition": "NONE"
+ },
+ "backend/orders_api.py:12": {
+  "is_temporary": false
+ },
+ "tests/test_checkout.py:4": {
+  "is_temporary": true,
+  "condition": "ELAPSED"
+ },
+ "tools/vscode-ext/hover.ts:2": {
+  "is_temporary": true,
+  "condition": "ISSUE_CLOSED"
+ },
+ "tools/vscode-ext/audit.ts:2": {
+  "is_temporary": true,
+  "condition": "ISSUE_CLOSED"
+ },
+ "backend/migrations/cpf_documento.py:2": {
+  "is_temporary": true,
+  "condition": "ELAPSED"
+ }
+}
